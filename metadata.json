@@ -1,0 +1,6 @@
+{
+  "name": "ROADGUARD AI",
+  "description": "Beyond Navigation. Towards Predictive Road Safety. Interactive visual prototype for AI-assisted hazard intelligence, community verification, and dynamic risk alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

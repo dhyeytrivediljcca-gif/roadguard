@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --rg-bg: #f4f7fb;
+  --rg-surface: #ffffff;
+  --rg-navy: #0b1f3a;
+  --rg-navy-elevated: #132d52;
+  --rg-accent: #1d4ed8;
+  --rg-border: #e2e8f0;
+}
+
+html,
+body {
+  background-color: #f4f7fb;
+  color: #0f172a;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle road-network flow animation for hero pattern */
+@keyframes rg-dash-flow {
+  0% {
+    stroke-dashoffset: 160;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.rg-road-flow {
+  stroke-dasharray: 12 18;
+  animation: rg-dash-flow 12s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rg-road-flow {
+    animation: none;
+  }
+}
+
+/* Leaflet light corporate map styling */
+.leaflet-container {
+  background: #eef2f7 !important;
+  font-family: var(--font-sans) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.88) !important;
+  color: #64748b !important;
+  font-size: 10px !important;
+  border-top-left-radius: 4px;
+}
+
+.leaflet-control-attribution a {
+  color: #1e3a8a !important;
+}
+
+.rg-leaflet-tiles {
+  filter: contrast(1.02) saturate(0.92);
+}
+
+/* Clean corporate scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
